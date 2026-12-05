@@ -146,9 +146,19 @@ Auth via `COINGECKO_API_KEY` env var only (pro base
 
 ## Screenshots
 
-<!-- TODO (assets step): dashboard, survival curves, insight card -->
+Live-mode captures (2026-12-05, n = 2,658 pools):
 
-- `public/screenshots/` — to be added before submission.
+- `public/screenshots/dashboard.png` — headline stats + findings
+- `public/screenshots/survival-curves.png` — survival curves + cohort table
+- `public/screenshots/by-dex.png` — per-DEX survival table + oldest survivors
+- `public/screenshots/threshold-10k.png` — same study at the $10,000 bar
+- `public/screenshots/methodology.png` — methodology & limits panel
+
+## Demo
+
+`demo.mp4` (repo root) — 1:15 walkthrough with narration: the question,
+the first-week cliff, survival by launchpad, the $10K bar, and the
+methodology honesty notes. Script in `DEMO.md`.
 
 ## Project structure
 
